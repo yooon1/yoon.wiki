@@ -27,7 +27,18 @@ For each area the values are repeated for different year, so I changed the datas
 ![image](https://user-images.githubusercontent.com/112920709/189843241-4ff86ea3-0c43-4244-8eb7-91ed2356508b.png)  
 
  3) Join Shapefile and CVS data  
-![image](https://user-images.githubusercontent.com/112920709/189866774-64d65ff1-df4d-4a81-a6c6-d268d70595d5.png)
+![image](https://user-images.githubusercontent.com/112920709/189866774-64d65ff1-df4d-4a81-a6c6-d268d70595d5.png)  
+
+4. Export data  
+  1) I saved the London boroughs layer within the GeoPackage.  
+![image](https://user-images.githubusercontent.com/112920709/189876596-6e785dd4-81cf-4754-8dd8-765a994fae9e.png)  
+  
+  2) I was importing the CVS data and Shapefile data into my GeoPackage.  
+![image](https://user-images.githubusercontent.com/112920709/189876838-e7ab39a4-d90a-4343-8026-673cb323dee8.png)  
+  
+ 3)  
+![image](https://user-images.githubusercontent.com/112920709/189877152-2953cec4-8cb6-4d5b-8685-423f2e05f0ed.png)
+
 
 
 
