@@ -38,7 +38,8 @@ For each area the values are repeated for different year, so I changed the datas
   
  3>  
 ![image](https://user-images.githubusercontent.com/112920709/189877152-2953cec4-8cb6-4d5b-8685-423f2e05f0ed.png)  
-![image](https://user-images.githubusercontent.com/112920709/189877808-f96ea62e-9314-463b-aa8c-c2706a7c4178.png)
+![image](https://user-images.githubusercontent.com/112920709/189878278-b3281911-80b2-4312-bd07-60a47b272a7f.png)
+
 
 
 
