@@ -12,6 +12,7 @@
 
  1)Open the CVS Data and Create a PivotTable.  
 ![image](https://user-images.githubusercontent.com/112920709/189830519-3935d7c0-03d2-48f4-8fc2-7c3b63154dfc.png)  
+  
  2)As the original data was displaying incorrectly, I altered the total_action_taken to sum of..  
 ![image](https://user-images.githubusercontent.com/112920709/189831202-7ca9ccb7-2f16-43e1-a5c8-50bf6d7fb795.png)
 
