@@ -16,7 +16,7 @@ For each area the values are repeated for different year, so I changed the datas
   
  2) As the original data was displaying incorrectly, I altered the total_action_taken to sum of..  
 ![image](https://user-images.githubusercontent.com/112920709/189831202-7ca9ccb7-2f16-43e1-a5c8-50bf6d7fb795.png)  
-![image](https://user-images.githubusercontent.com/112920709/189834686-72522023-d014-464b-859e-4f4607d4ff51.png)  
+![image](https://user-images.githubusercontent.com/112920709/189867319-d25f94d2-5e13-4bf6-bbc5-b0172e2dd494.png) 
 
 **3. Join data**  
  1) Open QGIS and load the London_Borough_Excluding_MHW.shp  
