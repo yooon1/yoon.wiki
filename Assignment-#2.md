@@ -19,8 +19,13 @@ For each area the values are repeated for different year, so I changed the datas
 ![image](https://user-images.githubusercontent.com/112920709/189834686-72522023-d014-464b-859e-4f4607d4ff51.png)  
 
 **3. Join data**  
- 1) Open QGIS and load the London_Borough_Excluding_MHW.shp
-![image](https://user-images.githubusercontent.com/112920709/189837308-a47f33cc-6557-453f-8a05-148c60e3e9f6.png)
+ 1) Open QGIS and load the London_Borough_Excluding_MHW.shp  
+![image](https://user-images.githubusercontent.com/112920709/189843241-4ff86ea3-0c43-4244-8eb7-91ed2356508b.png)
+![image](https://user-images.githubusercontent.com/112920709/189838512-ad17b0f8-051b-4df1-8770-d82d488a2dfa.png)  
+  
+ 2) load the CVS file into QGIS in order to join it to a .shp file  
+![image](https://user-images.githubusercontent.com/112920709/189838218-029dbf9f-2c80-4840-a016-1b70756e10ec.png)
+
 
 
 
