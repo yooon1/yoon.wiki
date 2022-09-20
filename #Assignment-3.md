@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/112920709/191171386-7bb4f7e6-63c8-460b-b391-4a8579815bab.png)  
 
  -summury, plot 이용하기  
-![image](https://user-images.githubus
+![image](https://user-images.githubusercontent.com/112920709/191265811-e4f6ccf5-20b7-4c3c-8dd8-d25c4ea12467.png)
 
  -Geometry(Outline of the shape)   
 ![image](https://user-images.githubusercontent.com/112920709/191172108-1c3e0da1-194a-4024-865a-57c0b7ecc356.png)  
