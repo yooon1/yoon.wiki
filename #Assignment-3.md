@@ -12,9 +12,9 @@
 
 **CVS File load
 ![image](https://user-images.githubusercontent.com/112920709/191243630-2e992df1-aa10-4e3c-a931-561ec27d9086.png)  
-다음과 같이 에러가 발생함. 그래서 locale(encoding="latin1")를 추가하여 오류를 해결함.  
+다음과 같이 에러가 발생함. 그래서 locale(encoding="latin1")를 추가하여 오류를 해결하려 했으나 년도가 표시되지 않고 x2..로 표시됨.  
+이거 어떻게 해결해야 할까요?  
 
-오류해결
 ![image](https://user-images.githubusercontent.com/112920709/191243915-b98e6260-41ac-4f29-a727-a12ecc6147a1.png)  
 
 ## Data join  
