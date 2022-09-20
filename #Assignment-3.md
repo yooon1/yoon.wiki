@@ -13,7 +13,13 @@
 **CVS File load
 ![image](https://user-images.githubusercontent.com/112920709/191243630-2e992df1-aa10-4e3c-a931-561ec27d9086.png)  
 오류해결
-![image](https://user-images.githubusercontent.com/112920709/191243915-b98e6260-41ac-4f29-a727-a12ecc6147a1.png)
+![image](https://user-images.githubusercontent.com/112920709/191243915-b98e6260-41ac-4f29-a727-a12ecc6147a1.png)  
+
+## Data join  
+![image](https://user-images.githubusercontent.com/112920709/191247327-8222ffef-32e9-4ca5-bcb9-68ba781baf9c.png)  
+![image](https://user-images.githubusercontent.com/112920709/191263435-aad15332-c3d0-44a0-aa4d-45ec31df83ac.png)
+
+
 
 
  
