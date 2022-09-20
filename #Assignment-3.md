@@ -4,14 +4,16 @@
 *Shape file load
 ![image](https://user-images.githubusercontent.com/112920709/191171386-7bb4f7e6-63c8-460b-b391-4a8579815bab.png)  
 
--summury, plot 이용하기  
+ -summury, plot 이용하기  
 ![image](https://user-images.githubus
 
--Geometry(Outline of the shape)   
+ -Geometry(Outline of the shape)   
 ![image](https://user-images.githubusercontent.com/112920709/191172108-1c3e0da1-194a-4024-865a-57c0b7ecc356.png)  
 
 **CVS File load
 ![image](https://user-images.githubusercontent.com/112920709/191243630-2e992df1-aa10-4e3c-a931-561ec27d9086.png)  
+다음과 같이 에러가 발생함. 그래서 locale(encoding="latin1")를 추가하여 오류를 해결함.  
+
 오류해결
 ![image](https://user-images.githubusercontent.com/112920709/191243915-b98e6260-41ac-4f29-a727-a12ecc6147a1.png)  
 
