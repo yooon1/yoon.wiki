@@ -1,4 +1,5 @@
 ## 문제
+런던의 행정 구역 별 호텔 수 표현하기
 
 
 ## 풀이
@@ -58,7 +59,19 @@ Airbnb 자료가 정의하는 런던과 london boroughs가 정의하는 런던�
 ### 3. 스타일 입히기  
 1) 레이어 속성  
 ![image](https://user-images.githubusercontent.com/112920709/198893829-cd3e97bb-7799-4962-ba91-8d061dc44b68.png)  
-![image](https://user-images.githubusercontent.com/112920709/198895960-4e3e2db4-f834-437f-8cce-17002252e6b0.png)
+![image](https://user-images.githubusercontent.com/112920709/198895960-4e3e2db4-f834-437f-8cce-17002252e6b0.png)  
+  
+2)인쇄 조판  
+![image](https://user-images.githubusercontent.com/112920709/198897653-1a4c8f06-41fd-490d-91eb-ce26f28fc16d.png)
+![image](https://user-images.githubusercontent.com/112920709/198898212-359bf5b5-39f5-4b68-b592-e85ba6b04f75.png)  
+![image](https://user-images.githubusercontent.com/112920709/198899403-8f7b14e9-7950-4fad-bd99-1729b2ab15fb.png)
+
+### 4. Export  
+  ![image](https://user-images.githubusercontent.com/112920709/198899577-84acf684-a20a-4846-8c52-8dfacfc9e2d4.png)
+
+
+
+
 
 
 
